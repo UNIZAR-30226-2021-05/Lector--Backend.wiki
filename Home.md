@@ -1,6 +1,6 @@
 ## Esta es la documentación de la API Lector--Backend  
 Para registrar y logear usuarios:  
-autenticacion  
+[autenticacion](https://github.com/UNIZAR-30226-2021-05/Lector--Backend/wiki/Autenticacion)  
 Para obtener el perfil de un usuario o para  
 modificar el perfil de un usuario:  
 usuario  
