@@ -1,1 +1,52 @@
-Esta es la autenticacion
+## Autenticación  
+### Login 
+Endpoint: https://rocky-waters-55301.herokuapp.com/rest-auth/login/  
+Método: POST
+Ejemplo request: 
+```
+http -f POST http://127.0.0.1:8000/usuario/rest-auth/login/ username=diego password=ejemplopass
+```
+
+Ejemplo response OK:  
+''' 
+{
+    "key": "1edc93f46800f0c2016c33c9c31377ca39fe0bdb"
+}
+'''
+Ejemplo response ERROR: Credenciales invalidas  
+'''
+{
+    "non_field_errors": [
+        "Unable to log in with provided credentials."
+    ]
+}
+
+'''
+
+### Registro  
+Endpoint: http://localhost:8000/rest-auth/registration/  
+Método: POST  
+Ejemplo request:  
+```
+http -f POST http://127.0.0.1:8000/usuario/rest-auth/registration/ username=diego email=ejemplo@e.com password1=ejemplopass password2=ejemplopass
+```
+
+Ejemplo response OK:
+```
+{
+    "key": "db5c1ad13d2f3dea39181346b04f9532454e5f09"
+}
+```
+
+Ejemplo response ERROR:usuario existe
+```
+{
+    "email": [
+        "A user is already registered with this e-mail address."
+    ],
+    "username": [
+        "A user with that username already exists."
+    ]
+}
+
+```
