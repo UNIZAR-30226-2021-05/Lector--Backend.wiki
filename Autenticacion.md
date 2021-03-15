@@ -8,20 +8,20 @@ http -f POST http://127.0.0.1:8000/usuario/rest-auth/login/ username=diego passw
 ```
 
 Ejemplo response OK:  
-''' 
+```
 {
     "key": "1edc93f46800f0c2016c33c9c31377ca39fe0bdb"
 }
-'''
-Ejemplo response ERROR: Credenciales invalidas  
-'''
+```
+Ejemplo response ERROR: Credenciales invalidas    
+```
 {
     "non_field_errors": [
         "Unable to log in with provided credentials."
     ]
 }
 
-'''
+```
 
 ### Registro  
 Endpoint: http://localhost:8000/rest-auth/registration/  
