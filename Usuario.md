@@ -1,5 +1,5 @@
 ## Usuario  
 ### Obtener perfil de usuario  
+Endpoint: 
 
-
-## Modificar perfil de usuario  
+### Modificar perfil de usuario  
