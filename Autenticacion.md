@@ -4,7 +4,7 @@ Endpoint: https://rocky-waters-55301.herokuapp.com/rest-auth/login/
 Método: POST
 Ejemplo request: 
 ```
-http -f POST http://127.0.0.1:8000/usuario/rest-auth/login/ username=diego password=ejemplopass
+http -f POST http://lectorbrainbook.herokuapp.com/rest-auth/login/ username=diego password=ejemplopass
 ```
 
 Ejemplo response OK:  
@@ -28,7 +28,7 @@ Endpoint: http://localhost:8000/rest-auth/registration/
 Método: POST  
 Ejemplo request:  
 ```
-http -f POST http://127.0.0.1:8000/usuario/rest-auth/registration/ username=diego email=ejemplo@e.com password1=ejemplopass password2=ejemplopass
+http -f POST http://lectorbrainbook.herokuapp.com/rest-auth/registration/ username=diego email=ejemplo@e.com password1=ejemplopass password2=ejemplopass
 ```
 
 Ejemplo response OK:
