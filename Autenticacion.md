@@ -2,6 +2,9 @@
 ### Login 
 Endpoint: http://lectorbrainbook.herokuapp.com/rest-auth/login/  
 Método: POST
+IMPORTANTE: key es el token de sesión que hay que guardar en la cache del front para poder mantener la sesión del usuario.  
+            Cualquier otra petición a la API requerirá el campo:
+
 Ejemplo request: 
 ```
 http -f POST http://lectorbrainbook.herokuapp.com/rest-auth/login/ username=diego password=ejemplopass
