@@ -1,6 +1,6 @@
 ## Autenticación  
 ### Login 
-Endpoint: https://rocky-waters-55301.herokuapp.com/rest-auth/login/  
+Endpoint: http://lectorbrainbook.herokuapp.com/rest-auth/login/  
 Método: POST
 Ejemplo request: 
 ```
@@ -24,7 +24,7 @@ Ejemplo response ERROR: Credenciales invalidas
 ```
 
 ### Registro  
-Endpoint: http://localhost:8000/rest-auth/registration/  
+Endpoint: http://lectorbrainbook.herokuapp.com/rest-auth/registration/  
 Método: POST  
 Ejemplo request:  
 ```
