@@ -25,7 +25,7 @@ Ejemplo response ERROR: token invalido
 
 
 ### Modificar perfil de usuario  
-Endpoint: https://lectorbrainbook.herokuapp.com/usuario/<str:username>
+Endpoint: https://lectorbrainbook.herokuapp.com/usuario/<<str:username>>
 Metodo: PUT  
 Ejemplo request:  
 ```
