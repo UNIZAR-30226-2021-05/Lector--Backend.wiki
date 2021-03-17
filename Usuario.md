@@ -1,6 +1,6 @@
 ## Usuario  
 ### Obtener perfil de usuario  
-Endpoint: http://lectorbrainbook.herokuapp.com/usuario/\<str:username\>  
+Endpoint: http://lectorbrainbook.herokuapp.com/usuario/<<str:username>>  
 Metodo: GET  
 Ejemplo request:
 ```
