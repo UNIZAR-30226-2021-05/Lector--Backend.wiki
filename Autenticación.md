@@ -1,8 +1,8 @@
 ## Autenticación  
 ### Login
-* Endpoint: http://lectorbrainbook.herokuapp.com/rest-auth/login/  
-* Método: POST  
-* #### RESPUESTA: "key" es el token de sesión que hay que guardar en la cache del front para poder mantener la sesión del usuario.     
+Endpoint: http://lectorbrainbook.herokuapp.com/rest-auth/login/  
+Método: POST  
+#### RESPUESTA: "key" es el token de sesión que hay que guardar en la cache del front para poder mantener la sesión del usuario.     
 ####            Cualquier otra petición a la API requerirá el campo:  
 ```Authorization: Token 1edc93f46800f0c2016c33c9c31377ca39fe0bdb'```  
 
@@ -32,9 +32,9 @@ Ejemplo response ERROR: Credenciales invalidas
 ```
 
 ### Registro  
-* Endpoint: http://lectorbrainbook.herokuapp.com/rest-auth/registration/  
-* Método: POST  
-* #### RESPUESTA: "key" es el token de sesión que hay que guardar en la cache del front para poder mantener la sesión del usuario.     
+Endpoint: http://lectorbrainbook.herokuapp.com/rest-auth/registration/  
+Método: POST  
+#### RESPUESTA: "key" es el token de sesión que hay que guardar en la cache del front para poder mantener la sesión del usuario.     
 ####            Cualquier otra petición a la API requerirá el campo:  
 ```Authorization: Token 1edc93f46800f0c2016c33c9c31377ca39fe0bdb'```  
 Ejemplo request:  
