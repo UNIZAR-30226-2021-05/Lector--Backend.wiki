@@ -92,7 +92,6 @@ Ejemplo response OK:
     "tipoLetra": "arial"
 }
 ```  
-```  
 Ejemplo response ERROR: token invalido
 ```  
 {
