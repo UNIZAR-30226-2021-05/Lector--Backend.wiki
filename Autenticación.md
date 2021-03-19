@@ -66,7 +66,7 @@ Endpoint: http://lectorbrainbook.herokuapp.com/rest-auth/registration/
 Método: POST  
 Ejemplo request:  
 ```
-http http://lectorbrainbook.herokuapp.com/rest-auth/password/change/ 'Authorization: Token dacf1bf591eb3d18b30679f4cf6c7b4563b158e9' new_password1=12345678 new_password2=12345678
+http -f POST http://lectorbrainbook.herokuapp.com/rest-auth/password/change/ 'Authorization: Token dacf1bf591eb3d18b30679f4cf6c7b4563b158e9' new_password1=12345678 new_password2=12345678
 ```
 Ejemplo response OK
 ```
