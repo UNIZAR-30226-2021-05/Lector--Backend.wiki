@@ -80,21 +80,21 @@ Ejemplo response ERROR: token invalido
 Endpoint: http://lectorbrainbook.herokuapp.com/usuario/preferencias/<<str:username>>  
 Metodo: PUT  
 Ejemplo request:
-```
+```  
  http -f PUT http://lectorbrainbook.herokuapp.com/usuario/preferencias/pepe 'Authorization: Token 071338cfcb51d8ee88daea85d968357f8c47cf89' tamanoLetra=14  
-```
+```  
 Ejemplo response OK:
-```
+```  
 {
     "colorBg": "white",
     "colorLetra": "black",
     "tamanoLetra": 14,
     "tipoLetra": "arial"
 }
-```
-```
+```  
+```  
 Ejemplo response ERROR: token invalido
-```
+```  
 {
     "detail": "Invalid token."
 }
