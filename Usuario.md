@@ -10,8 +10,7 @@ Ejemplo response OK:
 ```
 {
     "email": "j@j.com",
-    "first_name": "",
-    "last_name": "",
+    "pathFoto": "www.example.com/defaultProfile.jpg"
     "username": "pepe"
 }
 ```
@@ -29,7 +28,7 @@ Endpoint: https://lectorbrainbook.herokuapp.com/usuario/<<str:username>>
 Metodo: PUT  
 Ejemplo request:  
 ```
-http -f PUT http://lectorbrainbook.herokuapp.com/usuario/pepe 'Authorization: Token 071338cfcb51d8ee88daea85d968357f8c47cf89' username=test5 first_name=jhon last_name=kenedy email=j@j.com
+http -f PUT http://lectorbrainbook.herokuapp.com/usuario/pepe 'Authorization: Token 071338cfcb51d8ee88daea85d968357f8c47cf89' username=test5 pathFoto="www.example.com/fotoTest5.jpg" email=j@j.com
 ```
 
 Ejemplo response OK:
@@ -37,8 +36,7 @@ Ejemplo response OK:
 ```
 {
     "email": "j@j.com",
-    "first_name": "jhon",
-    "last_name": "kenedy",
+    "pathFoto": "www.example.com/fotoTest5.jpg
     "username": "test5"
 }
 
