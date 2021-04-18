@@ -53,8 +53,8 @@ Ejemplo response ERROR: token invalido
     "detail": "Invalid token."
 }
 
+```
 Notas: Todos los campos son cadenas con cierta longitud máxima. ISBN: max_length = 13. formato: max_length = 5. pathLibro: max_length = 200.
 portada: max_length = 200. sinopsis: max_length = 1000. titulo: max_length = 30.
 Los atributos ISBN, formato, pathLibro y titulo son obligatorios para que funcione, portada y sinopsis son opcionales. Además, el ISBN no se puede cambiar.
-```
 
