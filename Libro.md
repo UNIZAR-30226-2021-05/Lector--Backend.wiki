@@ -56,18 +56,18 @@ Ejemplo response ERROR: token invalido
 }
 
 ```
-Notas: Casi todos los campos son cadenas con cierta longitud máxima.ISBN: max_length = 13. formato: max_length = 5. pathLibro: max_length = 200.
-portada: max_length = 200. sinopsis: max_length = 1000. titulo: max_length = 30.
-Los atributos ISBN, formato, pathLibro y titulo son obligatorios para que funcione, portada y sinopsis son opcionales. Además, el ISBN no se puede cambiar.
+Notas: Todos los campos excepto autor son cadenas con cierta longitud máxima.  
+ISBN: max_length = 13. formato: max_length = 5. pathLibro: max_length = 200. portada: max_length = 200. sinopsis: max_length = 1000. titulo: max_length = 30.  
+Los atributos ISBN, formato, pathLibro y titulo son obligatorios para que funcione, portada, sinopsis y autor son opcionales. Además, el ISBN no se puede cambiar y el autor debe existir.
 
 
 
 ### Obtener lista de libros
-Endpoint: http://lectorbrainbook.herokuapp.com/libro/autor/todos/
+Endpoint: http://lectorbrainbook.herokuapp.com/libro/todos/
 Metodo: GET  
 Ejemplo request:
 ```
-http  http://lectorbrainbook.herokuapp.com/libro/autor/todos/
+http  http://lectorbrainbook.herokuapp.com/libro/todos/
 ```
 Ejemplo response OK:
 ```
