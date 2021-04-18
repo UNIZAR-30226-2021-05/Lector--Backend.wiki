@@ -29,7 +29,7 @@ Ejemplo response ERROR: token invalido
 
 ### Modificar datos de un libro 
 Endpoint: https://lectorbrainbook.herokuapp.com/libro/<<str:ISBN>>  
-Metodo: POST
+Metodo: POST  
 Ejemplo request:  
 ```
 http -f POST http://lectorbrainbook.herokuapp.com/libro/1234567890123 'Authorization: Token 36dca51b97033b158de13a4ecf785af5211c2a15' formato="txt" titulo="Titulo del libro" ISBN="1234567890123" pathLibro="/libros/archivo.extension"
@@ -63,7 +63,7 @@ Los atributos ISBN, formato, pathLibro y titulo son obligatorios para que funcio
 
 
 ### Obtener lista de libros
-Endpoint: http://lectorbrainbook.herokuapp.com/libro/todos/
+Endpoint: http://lectorbrainbook.herokuapp.com/libro/todos/  
 Metodo: GET  
 Ejemplo request:
 ```
@@ -128,6 +128,4 @@ Ejemplo response OK:
     ],
     "genero": "terror"
 }
-
-
 ```
