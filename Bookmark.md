@@ -1,6 +1,6 @@
 ## Bookmark  
 ### Obtener bookamrks de un usuario en un libro
-Endpoint: http://lectorbrainbook.herokuapp.com/bookmark/<str:username>/<str:ISBN>  
+Endpoint: http://lectorbrainbook.herokuapp.com/bookmark/<<str:username>>/<<str:ISBN>>  
 Metodo: GET  
 Ejemplo request:
 ```
@@ -34,7 +34,7 @@ Nota: El campo Usuario es el id del usuario al que pertenece en vez del ISBN ya 
 
 
 ### Modificar datos de un bookmark 
-Endpoint: https://lectorbrainbook.herokuapp.com/bookmark/<str:id>  
+Endpoint: https://lectorbrainbook.herokuapp.com/bookmark/<<str:id>>  
 Metodo: POST  
 Ejemplo request:  
 ```
