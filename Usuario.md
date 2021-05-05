@@ -98,3 +98,17 @@ Ejemplo response ERROR: token invalido
 }
 
 ```  
+
+### Obtener imaagen de perfil delusuario  
+Endpoint: http://lectorbrainbook.herokuapp.com/usuario/image/<str:pk>
+Metodo: GET  
+Ejemplo request:
+```
+ http http://lectorbrainbook.herokuapp.com/usuario/usuario/image/profile.jpg 'Authorization: Token 071338cfcb51d8ee88daea85d968357f8c47cf89'
+```
+Ejemplo response OK:
+```
+{
+    "url": "https://dl.dropboxusercontent.com/s/fy8x3op4pxx80dd/profile.jpg?dl=0"
+}
+```
