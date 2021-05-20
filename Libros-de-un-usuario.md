@@ -40,4 +40,4 @@ Ejemplo response OK:
 
 ```
 Nota: En caso de que el usuario no tenga el libro en la lista de guardados se añadirá con los parámetros puestos en la petición.
-En caso de que el usuario ya tenga el libro en su lista se modificarán los datos. Además del offset, también es posible cambiar el estado de lectura (leyendo='True' o leyendo='False) y la puntuación del usuario al libro (puntuacion=<<int:0-10>>), aunquq la puntuación de momento no sirve para nada.
+En caso de que el usuario ya tenga el libro en su lista se modificarán los datos. Además del offset, también es posible cambiar el estado de lectura (leyendo='True' o leyendo='False') y la puntuación del usuario al libro (puntuacion=<<int:0-10>>), aunquq la puntuación de momento no sirve para nada.
