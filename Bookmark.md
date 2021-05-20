@@ -33,6 +33,32 @@ Nota: El campo Usuario es el id del usuario al que pertenece en vez del ISBN ya 
 
 
 
+### Crear un bookmark
+Endpoint: https://lectorbrainbook.herokuapp.com/bookmark/crear/<<str:username>>/<<str:ISBN>>  
+Metodo: POST  
+Ejemplo request:  
+```
+http  -f POST http://lectorbrainbook.herokuapp.com/bookmark/crear/alonso/1234567890124 titulo='tit42' offset='123123' cuerpo='blablabla'
+```
+
+Ejemplo response OK:
+
+```
+{
+    "Libro": "1234567890124",
+    "Usuario": 2,
+    "cuerpo": "blablabla",
+    "esAnotacion": true,
+    "id": 7,
+    "offset": 123123,
+    "titulo": "tit42"
+}
+```
+Notas: El titulo es una cadena de longitud máxima 20. El cuerpo tiene longitud máxima 500. 
+Los tres atributos son obligatorios para que funcione. En caso de no querer cuerpo hacer la llamada con cuerpo=''.
+
+
+
 ### Modificar datos de un bookmark 
 Endpoint: https://lectorbrainbook.herokuapp.com/bookmark/<<str:id>>  
 Metodo: POST  
@@ -56,5 +82,5 @@ Ejemplo response OK:
 
 
 ```
-Notas: El titulo es una cadena de longitud máxima 20. El cuerpo es opcional y es tiene longitud máxima 500. 
+Notas: El titulo es una cadena de longitud máxima 20. El cuerpo es opcional y tiene longitud máxima 500. 
 Los atributos Usuario, Libro, offset y titulo son obligatorios para que funcione, el resto son opcionales.
