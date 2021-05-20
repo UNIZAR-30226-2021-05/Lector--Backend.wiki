@@ -1,5 +1,5 @@
 ## Bookmark  
-### Obtener bookamrks de un usuario en un libro
+### Obtener bookmarks de un usuario en un libro
 Endpoint: http://lectorbrainbook.herokuapp.com/bookmark/<<str:username>>/<<str:ISBN>>  
 Metodo: GET  
 Ejemplo request:
