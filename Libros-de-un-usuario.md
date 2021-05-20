@@ -1,0 +1,43 @@
+## Libros de un usuario
+### Obtener todos los libros de un usuario
+Endpoint: http  http://lectorbrainbook.herokuapp.com/usuario/guardar/<<str:username>>
+Metodo: GET  
+Ejemplo request:
+```
+http  http://lectorbrainbook.herokuapp.com/usuario/guardar/alonso
+```
+Ejemplo response OK:
+```
+[
+    {
+        "currentOffset": 0,
+        "leyendo": true,
+        "libro": "1234567890123"
+    },
+    {
+        "currentOffset": 9993,
+        "leyendo": true,
+        "libro": "1234567890124"
+    }
+]
+```
+
+### Guardar o consultar un libro de un usuario
+Endpoint: http  http://lectorbrainbook.herokuapp.com/usuario/guardar/<<str:username>>/<<str:ISBN>>
+Metodo: POST  
+Ejemplo request:
+```
+http  -f POST http://lectorbrainbook.herokuapp.com/usuario/guardar/alonso/1234567890126 currentOffset='123'
+```
+
+Ejemplo response OK:
+```
+{
+    "currentOffset": 123,
+    "leyendo": true,
+    "libro": "1234567890126"
+}
+
+```
+Nota: En caso de que el usuario no tenga el libro en la lista de guardados se añadirá con los parámetros puestos en la petición.
+En caso de que el usuario ya tenga el libro en su lista se modificarán los datos. Además del offset, también es posible cambiar el estado de lectura (leyendo='True' o leyendo='False) y la puntuación del usuario al libro (puntuacion=<<int>>), aunquq la puntuación de momento no sirve para nada.
