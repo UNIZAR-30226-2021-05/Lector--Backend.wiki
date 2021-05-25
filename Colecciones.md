@@ -5,7 +5,7 @@ Endpoint: http://lectorbrainbook.herokuapp.com/usuario/coleccion/<<str:username>
 Metodo: GET  
 Ejemplo request:
 ```
- http https://lectorbrainbook.herokuapp.com/usuario/coleccion/diego
+ http GET https://lectorbrainbook.herokuapp.com/usuario/coleccion/diego
 ```
 Ejemplo response OK:
 ```
@@ -38,7 +38,7 @@ Endpoint: http://lectorbrainbook.herokuapp.com/usuario/coleccion/<<str:username>
 Metodo: GET  
 Ejemplo request:
 ```
- http https://lectorbrainbook.herokuapp.com/usuario/coleccion/diego/comedia
+ http GET https://lectorbrainbook.herokuapp.com/usuario/coleccion/diego/comedia
 ```
 Ejemplo response OK:
 ```
@@ -69,7 +69,7 @@ Endpoint: http://lectorbrainbook.herokuapp.com/usuario/coleccion/<<str:username>
 Metodo: PUT  
 Ejemplo request:
 ```
- http https://lectorbrainbook.herokuapp.com/usuario/coleccion/diego/comedia libros=9783552051911,753216987965,12326549878
+ http PUT https://lectorbrainbook.herokuapp.com/usuario/coleccion/diego/comedia libros=9783552051911,753216987965,12326549878
 ```
 Ejemplo response OK:
 ```
@@ -89,7 +89,7 @@ Endpoint: http://lectorbrainbook.herokuapp.com/usuario/coleccion/rename/<<str:us
 Metodo: PUT  
 Ejemplo request:
 ```
- http https://lectorbrainbook.herokuapp.com/usuario/coleccion/rename/diego 'Authorization: Token 071338cfcb51d8ee88daea85d968357f8c47cf89' oldTitulo=comedia newTitulo=comediaGriega
+ http PUT https://lectorbrainbook.herokuapp.com/usuario/coleccion/rename/diego 'Authorization: Token 071338cfcb51d8ee88daea85d968357f8c47cf89' oldTitulo=comedia newTitulo=comediaGriega
 ```
 Ejemplo response OK:
 ```
@@ -118,7 +118,7 @@ Endpoint: http://lectorbrainbook.herokuapp.com/usuario/coleccion/delete/<<str:us
 Metodo: PUT  
 Ejemplo request:
 ```
- http https://lectorbrainbook.herokuapp.com/usuario/coleccion/delete/diego 'Authorization: Token 071338cfcb51d8ee88daea85d968357f8c47cf89' titulo=comedia
+ http PUT https://lectorbrainbook.herokuapp.com/usuario/coleccion/delete/diego 'Authorization: Token 071338cfcb51d8ee88daea85d968357f8c47cf89' titulo=comedia
 ```
 Ejemplo response OK:
 ```
