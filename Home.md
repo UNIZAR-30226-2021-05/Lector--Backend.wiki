@@ -6,4 +6,6 @@ modificar el perfil de un usuario:
 [usuario](https://github.com/UNIZAR-30226-2021-05/Lector--Backend/wiki/Usuario)  
 Para obtener datos de libros, autores y generos:  
 [libro](https://github.com/UNIZAR-30226-2021-05/Lector--Backend/wiki/Libro)  
+Para crear, renombrar y eliminar colecciones
+[libro](https://github.com/UNIZAR-30226-2021-05/Lector--Backend/wiki/Colecciones)  
 
