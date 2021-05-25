@@ -9,15 +9,6 @@ Ejemplo request:
 ```
 Ejemplo response OK:
 ```
-### Obtener colección 
-Endpoint: http://lectorbrainbook.herokuapp.com/usuario/coleccion/<<str:username>>  
-Metodo: GET  
-Ejemplo request:
-```
- http https://lectorbrainbook.herokuapp.com/usuario/coleccion/diego/comedia
-```
-Ejemplo response OK:
-```
 [
     {
         "titulo": "accion"
