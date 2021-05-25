@@ -1,10 +1,53 @@
 ## Colecciones 
+
+### Obtener lista de colecciones 
+Endpoint: http://lectorbrainbook.herokuapp.com/usuario/coleccion/<<str:username>>  
+Metodo: GET  
+Ejemplo request:
+```
+ http https://lectorbrainbook.herokuapp.com/usuario/coleccion/diego/comedia
+```
+Ejemplo response OK:
+```
 ### Obtener colección 
 Endpoint: http://lectorbrainbook.herokuapp.com/usuario/coleccion/<<str:username>>  
 Metodo: GET  
 Ejemplo request:
 ```
- http https://lectorbrainbook.herokuapp.com/usuario/coleccion/diego 'Authorization: Token 071338cfcb51d8ee88daea85d968357f8c47cf89' titulo=accion
+ http https://lectorbrainbook.herokuapp.com/usuario/coleccion/diego/comedia
+```
+Ejemplo response OK:
+```
+[
+    {
+        "titulo": "accion"
+    },
+    {
+        "titulo": "comedia"
+    },
+    {
+        "titulo": "dd"
+    },
+    {
+        "titulo": "de"
+    },
+    {
+        "titulo": "kk"
+    }
+]
+
+```
+Ejemplo response no tienes colecciones
+```
+[]
+```  
+
+### Obtener colección 
+Endpoint: http://lectorbrainbook.herokuapp.com/usuario/coleccion/<<str:username>>/<<str:titulo>> 
+Metodo: GET  
+Ejemplo request:
+```
+ http https://lectorbrainbook.herokuapp.com/usuario/coleccion/diego/comedia
 ```
 Ejemplo response OK:
 ```
@@ -20,8 +63,9 @@ Ejemplo response OK:
             "titulo": "las_uvas_de_la_ira"
         }
     ],
-    "titulo": "accion"
+    "titulo": "comedia"
 }
+
 
 ```
 Ejemplo response ERROR: No existe coleccion
