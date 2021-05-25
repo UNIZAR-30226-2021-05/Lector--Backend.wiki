@@ -54,7 +54,7 @@ Endpoint: http://lectorbrainbook.herokuapp.com/usuario/coleccion/rename/<<str:us
 Metodo: PUT  
 Ejemplo request:
 ```
- http https://lectorbrainbook.herokuapp.com/usuario/coleccion/diego 'Authorization: Token 071338cfcb51d8ee88daea85d968357f8c47cf89' oldTitulo=comedia newTitulo=comediaGriega
+ http https://lectorbrainbook.herokuapp.com/usuario/coleccion/rename/diego 'Authorization: Token 071338cfcb51d8ee88daea85d968357f8c47cf89' oldTitulo=comedia newTitulo=comediaGriega
 ```
 Ejemplo response OK:
 ```
