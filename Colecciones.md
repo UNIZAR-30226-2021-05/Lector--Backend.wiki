@@ -65,11 +65,11 @@ Ejemplo response ERROR: No existe coleccion
 ```  
 
 ### Crear colección 
-Endpoint: http://lectorbrainbook.herokuapp.com/usuario/coleccion/<<str:username>>  
+Endpoint: http://lectorbrainbook.herokuapp.com/usuario/coleccion/<<str:username>>/<<str:titulo>>  
 Metodo: PUT  
 Ejemplo request:
 ```
- http https://lectorbrainbook.herokuapp.com/usuario/coleccion/diego 'Authorization: Token 071338cfcb51d8ee88daea85d968357f8c47cf89' titulo=comedia libros=9783552051911,753216987965,12326549878
+ http https://lectorbrainbook.herokuapp.com/usuario/coleccion/diego/comedia libros=9783552051911,753216987965,12326549878
 ```
 Ejemplo response OK:
 ```
