@@ -5,7 +5,7 @@ Endpoint: http://lectorbrainbook.herokuapp.com/usuario/coleccion/<<str:username>
 Metodo: GET  
 Ejemplo request:
 ```
- http https://lectorbrainbook.herokuapp.com/usuario/coleccion/diego/comedia
+ http https://lectorbrainbook.herokuapp.com/usuario/coleccion/diego
 ```
 Ejemplo response OK:
 ```
