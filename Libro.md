@@ -59,7 +59,7 @@ Ejemplo response ERROR: token invalido
 Notas: Todos los campos excepto autor son cadenas con cierta longitud máxima.  
 ISBN: max_length = 13. formato: max_length = 5. pathLibro: max_length = 200. portada: max_length = 200. sinopsis: max_length = 1000. titulo: max_length = 30.  
 Los atributos ISBN, formato, pathLibro y titulo son obligatorios para que funcione, portada, sinopsis y autor son opcionales. Además, el ISBN no se puede cambiar y el autor debe existir.
-En caso de que el libro no exista en la base de datos se creará. En caso de crear el libro será necesario pasarle el campo de autor y que exista.
+En caso de que el libro no exista en la base de datos se creará. En caso de crear el libro será necesario pasarle el campo de autor. Al igual que con el libro, si el autor existe se le asigna el libro, si no existe se crea el autor.
 
 
 
