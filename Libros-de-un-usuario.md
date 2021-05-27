@@ -42,6 +42,27 @@ Ejemplo response OK:
 Nota: En caso de que el usuario no tenga el libro en la lista de guardados se añadirá con los parámetros puestos en la petición.
 En caso de que el usuario ya tenga el libro en su lista se modificarán los datos. Además del offset, también es posible cambiar el estado de lectura (leyendo='True' o leyendo='False') y la puntuación del usuario al libro (puntuacion=<<int:0-10>>), aunque la puntuación de momento no sirve para nada.
 
+### Comprobar si un usuario tiene un libro guardado
+Endpoint: http  http://lectorbrainbook.herokuapp.com/usuario/guardar/<<str:username>>/<<str:ISBN>>  
+Metodo: GET  
+Ejemplo request:
+```
+http  http://lectorbrainbook.herokuapp.com/usuario/guardar/alonso/1234567890123
+```
+Ejemplo response si:
+```
+{
+    "correcto": "El usuario tiene el libro"
+}
+```
+
+Ejemplo response no:
+```
+{
+    "error": "El usuario no tiene el libro"
+}
+```
+
 ### Borrar un libro de un usuario
 Endpoint: http  http://lectorbrainbook.herokuapp.com/usuario/guardar/delete/<<str:username>>/<<str:ISBN>>  
 Metodo: POST  
